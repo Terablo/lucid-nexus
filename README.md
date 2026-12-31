@@ -59,10 +59,16 @@ controls if you want to tune the look.
 
 ![The same car at night, headlights on](https://raw.githubusercontent.com/Terablo/lucid-nexus/main/images/night.webp)
 
-**Climate and seats.** Set the cabin temperature and mode, use Defrost or
-Max A/C in one tap, and drive every heated or ventilated seat and the steering
-wheel from a seat-by-seat cabin plan. While Pet Mode or Keep Climate holds the
-cabin, the card says so. It finds these controls automatically.
+**Live Weather.** Rain, snow, hail and wind around your car, as hard as your Home
+Assistant weather entity says. Snow piles up on the car from the last 24 hours of
+snowfall where it is parked, and blows off when you drive away. It is off until
+you turn it on in Settings > Scene Lighting > Live Weather.
+
+**Climate and seats.** Set the cabin temperature with a slider, by typing it or
+with - and +, use Defrost or Max A/C in one tap, and drive every heated or
+ventilated seat and the steering wheel from a seat-by-seat cabin plan. While Pet
+Mode or Keep Climate holds the cabin, the card says so. It finds these controls
+automatically.
 
 ![The climate page](https://raw.githubusercontent.com/Terablo/lucid-nexus/main/images/climate.webp)
 
@@ -247,19 +253,20 @@ them.
 | Model | Status |
 | --- | --- |
 | **Gravity** | Fully supported |
-| **Air** | Early access |
-| **Air Sapphire** | Early access |
+| **Air** | Supported |
+| **Air Sapphire** | Supported |
 
 The card reads your model from Home Assistant's device registry. To choose it
 yourself, set `model: gravity | air | sapphire`.
 
-**Early access** means nobody has checked that model against a real car yet.
-The card was built and tuned on a Gravity. An Air or a Sapphire loads like any
-car, with a small EARLY ACCESS badge in the corner. Hover over the badge to see
-the features that model cannot show yet. Depending on the model, these include
-fender flares, seat colour, stealth trim, lamp brightness matched to the real
-car and the fender badges. If you own an Air or a Sapphire, reports from you
-are what will move it out of early access.
+The card was built and tuned on a Gravity, and Air owners have confirmed that it
+works on theirs. The Sapphire uses the same 3D model as the Air, with its own
+wheels, spoiler and trim. We have not heard from a Sapphire owner yet, so if you
+have one, please tell us how it looks with Settings > Send Feedback.
+
+The Air and the Sapphire do not have lamp brightness matched to the real car or
+the fender badges yet. The Air also has no fender flares and no choice of seat
+colour.
 
 Versions before v0.3.33 needed `early_access_ack: true` before they would show
 an Air or a Sapphire. That is no longer needed, and leaving it in your
@@ -387,6 +394,10 @@ Feedback. Stock Home Assistant needs no change.
   `lucidwraps.studio` keeps a few optional extra scenes that a default card
   never loads.
 - **Map tiles** for the card's map come from OpenStreetMap.
+- **Live Weather**, if you turn it on, sends the car's location, rounded to about
+  1 km, to [Open-Meteo](https://open-meteo.com/) to look up recent snowfall. It
+  does so only at 10 °C or below, or when your weather entity gives no
+  temperature. Weather data by Open-Meteo, CC BY 4.0.
 - **Share Screenshot** makes its picture or GIF on your device. Nothing is
   uploaded.
 - **Send Feedback** sends your message, and the picture and drive data you
