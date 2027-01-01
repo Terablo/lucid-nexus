@@ -64,6 +64,15 @@ Assistant weather entity says. Snow piles up on the car from the last 24 hours o
 snowfall where it is parked, and blows off when you drive away. It is off until
 you turn it on in Settings > Scene Lighting > Live Weather.
 
+![Rain on a Sapphire, then snow piling up on a Gravity and blowing off as it drives away](https://raw.githubusercontent.com/Terablo/lucid-nexus/main/images/live-weather.gif)
+
+**Make It Snow.** No snow outside? Tap Make It Snow and it falls and piles up on
+your car, until you tap Stop, drive off or ten minutes pass. The button is on the
+Vehicle page all year, and on the main screen from December to January 7. It is
+just for fun and only changes what you see on your screen.
+
+![A Gravity covered in snow after tapping Make It Snow](https://raw.githubusercontent.com/Terablo/lucid-nexus/main/images/make-it-snow.webp)
+
 **Climate and seats.** Set the cabin temperature with a slider, by typing it or
 with - and +, use Defrost or Max A/C in one tap, and drive every heated or
 ventilated seat and the steering wheel from a seat-by-seat cabin plan. While Pet
